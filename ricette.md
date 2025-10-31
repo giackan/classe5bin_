@@ -1,4 +1,8 @@
 # ricette di famiglia
 ## elenco delle ricette
-file spaghetti1.md
-ricetta "Spaghetti aglio, olo e peperoncino"
+
+* Ricetta "Spaghetti aglio,olio e peperoncino"
+file: spaghetti1.md
+
+* Ricetta "Pennette al salmone"
+file: pennette1.md 
